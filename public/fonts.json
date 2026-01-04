@@ -1,0 +1,343 @@
+[
+  {
+    "family": "3620 Plaisir",
+    "category": "display",
+    "variants": [
+      {
+        "name": "Regular",
+        "file": "/fonts/3620-Plaisir-Regular.otf",
+        "format": "otf"
+      }
+    ]
+  },
+  {
+    "family": "Avantt TRIAL",
+    "category": "sans-serif",
+    "variants": [
+      {
+        "name": "Italic",
+        "file": "/fonts/Avantt-TRIAL-Italic.otf",
+        "format": "otf"
+      },
+      {
+        "name": "Thin",
+        "file": "/fonts/Avantt-TRIAL-Thin.otf",
+        "format": "otf"
+      },
+      {
+        "name": "Thin Italic",
+        "file": "/fonts/Avantt-TRIAL-Thin-Italic.otf",
+        "format": "otf"
+      },
+      {
+        "name": "Light",
+        "file": "/fonts/Avantt-TRIAL-Light.otf",
+        "format": "otf"
+      },
+      {
+        "name": "Light Italic",
+        "file": "/fonts/Avantt-TRIAL-Light-Italic.otf",
+        "format": "otf"
+      },
+      {
+        "name": "Regular",
+        "file": "/fonts/Avantt-TRIAL-Regular.otf",
+        "format": "otf"
+      },
+      {
+        "name": "Medium",
+        "file": "/fonts/Avantt-TRIAL-Medium.otf",
+        "format": "otf"
+      },
+      {
+        "name": "Medium Italic",
+        "file": "/fonts/Avantt-TRIAL-Medium-Italic.otf",
+        "format": "otf"
+      },
+      {
+        "name": "SemiBold",
+        "file": "/fonts/Avantt-TRIAL-SemiBold.otf",
+        "format": "otf"
+      },
+      {
+        "name": "SemiBold Italic",
+        "file": "/fonts/Avantt-TRIAL-SemiBold-Italic.otf",
+        "format": "otf"
+      },
+      {
+        "name": "Bold",
+        "file": "/fonts/Avantt-TRIAL-Bold.otf",
+        "format": "otf"
+      },
+      {
+        "name": "ExtraBold",
+        "file": "/fonts/Avantt-TRIAL-ExtraBold.otf",
+        "format": "otf"
+      },
+      {
+        "name": "ExtraBold Italic",
+        "file": "/fonts/Avantt-TRIAL-ExtraBold-Italic.otf",
+        "format": "otf"
+      },
+      {
+        "name": "Heavy",
+        "file": "/fonts/Avantt-TRIAL-Heavy.otf",
+        "format": "otf"
+      },
+      {
+        "name": "Heavy Italic",
+        "file": "/fonts/Avantt-TRIAL-Heavy-Italic.otf",
+        "format": "otf"
+      }
+    ]
+  },
+  {
+    "family": "BROLIMO",
+    "category": "display",
+    "variants": [
+      {
+        "name": "Regular",
+        "file": "/fonts/BROLIMO-Regular.ttf",
+        "format": "ttf"
+      }
+    ]
+  },
+  {
+    "family": "CherieDEMO",
+    "category": "display",
+    "variants": [
+      {
+        "name": "Regular",
+        "file": "/fonts/CherieDEMO-Regular.ttf",
+        "format": "ttf"
+      }
+    ]
+  },
+  {
+    "family": "FSP DEMO Flink",
+    "category": "sans-serif",
+    "variants": [
+      {
+        "name": "Italic",
+        "file": "/fonts/FSP-DEMO-Flink-Italic.otf",
+        "format": "otf"
+      },
+      {
+        "name": "Thin",
+        "file": "/fonts/FSP-DEMO-Flink-Thin.otf",
+        "format": "otf"
+      },
+      {
+        "name": "Thin Italic",
+        "file": "/fonts/FSP-DEMO-Flink-Thin-Italic.otf",
+        "format": "otf"
+      },
+      {
+        "name": "Light",
+        "file": "/fonts/FSP-DEMO-Flink-Light.otf",
+        "format": "otf"
+      },
+      {
+        "name": "Light Italic",
+        "file": "/fonts/FSP-DEMO-Flink-Light-Italic.otf",
+        "format": "otf"
+      },
+      {
+        "name": "Regular",
+        "file": "/fonts/FSP-DEMO-Flink-Regular.otf",
+        "format": "otf"
+      },
+      {
+        "name": "Medium",
+        "file": "/fonts/FSP-DEMO-Flink-Medium.otf",
+        "format": "otf"
+      },
+      {
+        "name": "Medium Italic",
+        "file": "/fonts/FSP-DEMO-Flink-Medium-Italic.otf",
+        "format": "otf"
+      },
+      {
+        "name": "Bold",
+        "file": "/fonts/FSP-DEMO-Flink-Bold.otf",
+        "format": "otf"
+      },
+      {
+        "name": "Bold Italic",
+        "file": "/fonts/FSP-DEMO-Flink-Bold-Italic.otf",
+        "format": "otf"
+      },
+      {
+        "name": "Black",
+        "file": "/fonts/FSP-DEMO-Flink-Black.otf",
+        "format": "otf"
+      },
+      {
+        "name": "Black Italic",
+        "file": "/fonts/FSP-DEMO-Flink-Black-Italic.otf",
+        "format": "otf"
+      }
+    ]
+  },
+  {
+    "family": "FSP DEMO Flink Extra",
+    "category": "sans-serif",
+    "variants": [
+      {
+        "name": "Light",
+        "file": "/fonts/FSP-DEMO-Flink-Extra-Light.otf",
+        "format": "otf"
+      },
+      {
+        "name": "Bold",
+        "file": "/fonts/FSP-DEMO-Flink-Extra-Bold.otf",
+        "format": "otf"
+      }
+    ]
+  },
+  {
+    "family": "FSP DEMO Flnk xtr Bld tlc",
+    "category": "other",
+    "variants": [
+      {
+        "name": "Regular",
+        "file": "/fonts/FSP-DEMO-Flnk-xtr-Bld-tlc-Regular.otf",
+        "format": "otf"
+      }
+    ]
+  },
+  {
+    "family": "FSP DEMO Flnk xtr Lght tlc",
+    "category": "other",
+    "variants": [
+      {
+        "name": "Regular",
+        "file": "/fonts/FSP-DEMO-Flnk-xtr-Lght-tlc-Regular.otf",
+        "format": "otf"
+      }
+    ]
+  },
+  {
+    "family": "Galmine",
+    "category": "sans-serif",
+    "variants": [
+      {
+        "name": "Regular",
+        "file": "/fonts/Galmine-Regular.otf",
+        "format": "otf"
+      }
+    ]
+  },
+  {
+    "family": "Magilio",
+    "category": "display",
+    "variants": [
+      {
+        "name": "Regular",
+        "file": "/fonts/Magilio-Regular.otf",
+        "format": "otf"
+      }
+    ]
+  },
+  {
+    "family": "Mountain Daisy",
+    "category": "display",
+    "variants": [
+      {
+        "name": "Regular",
+        "file": "/fonts/Mountain-Daisy-Regular.otf",
+        "format": "otf"
+      }
+    ]
+  },
+  {
+    "family": "Nextra",
+    "category": "sans-serif",
+    "variants": [
+      {
+        "name": "Extrude",
+        "file": "/fonts/Nextra-Extrude.otf",
+        "format": "otf"
+      },
+      {
+        "name": "Outline",
+        "file": "/fonts/Nextra-Outline.otf",
+        "format": "otf"
+      },
+      {
+        "name": "Outline Slanted",
+        "file": "/fonts/Nextra-Outline-Slanted.otf",
+        "format": "otf"
+      },
+      {
+        "name": "Regular",
+        "file": "/fonts/Nextra-Regular.otf",
+        "format": "otf"
+      },
+      {
+        "name": "Slanted",
+        "file": "/fonts/Nextra-Slanted.otf",
+        "format": "otf"
+      }
+    ]
+  },
+  {
+    "family": "Rolisand",
+    "category": "display",
+    "variants": [
+      {
+        "name": "Regular",
+        "file": "/fonts/Rolisand-Regular.otf",
+        "format": "otf"
+      }
+    ]
+  },
+  {
+    "family": "Talesha Cond 02 Slant",
+    "category": "display",
+    "variants": [
+      {
+        "name": "Regular",
+        "file": "/fonts/Talesha-Cond-02-Slant-Regular.otf",
+        "format": "otf"
+      }
+    ]
+  },
+  {
+    "family": "Verwalter",
+    "category": "display",
+    "variants": [
+      {
+        "name": "Gradient",
+        "file": "/fonts/Verwalter-Gradient.otf",
+        "format": "otf"
+      },
+      {
+        "name": "Laser",
+        "file": "/fonts/Verwalter-Laser.otf",
+        "format": "otf"
+      },
+      {
+        "name": "Regular",
+        "file": "/fonts/Verwalter-Regular.otf",
+        "format": "otf"
+      }
+    ]
+  },
+  {
+    "family": "Zona Pro",
+    "category": "sans-serif",
+    "variants": [
+      {
+        "name": "ExtraLight",
+        "file": "/fonts/Zona-Pro-ExtraLight.otf",
+        "format": "otf"
+      },
+      {
+        "name": "Bold",
+        "file": "/fonts/Zona-Pro-Bold.otf",
+        "format": "otf"
+      }
+    ]
+  }
+]
